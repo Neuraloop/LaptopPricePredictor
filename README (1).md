@@ -26,8 +26,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Get the dataset
-Download `laptop_data.csv` from:
-https://github.com/campusx-official/laptop-price-predictor-regression-project
+ `laptop_data.csv` 
 
 Place it in the same folder as `train.py`.
 
